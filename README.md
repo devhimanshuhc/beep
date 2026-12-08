@@ -11,3 +11,5 @@ pytest -q
 uvicorn jobfeed.api:app --reload   # then open http://127.0.0.1:8000/jobs?city=Pune&q=analyst
 ```
 `GET /jobs` takes `city`, `q` (title contains) and `fresher_only` (default true). See `ISSUE.md` and `NOTES.md`.
+
+Session transcript (prompts + replies): [transcript/transcript.md](transcript/transcript.md) ([.docx](transcript/transcript.docx)).
