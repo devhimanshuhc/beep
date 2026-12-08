@@ -7,4 +7,4 @@
 - **Threw away:** url in the `dedupe` key: 44 groups had different base urls, so dupes didn't merge. Url only gets `utm_*` cleaned.
 - **Limits:** Render free tier sleeps, so the first hit is slow; `dedupe` keeps the first-seen post, not the newest.
 - **Limits:** some "Senior" titles are tagged Fresher/Internship; left as is since `experience` is the source of truth.
-- **Not done:** frontend track.
+- **Not done:** frontend track; I picked the backend track as asked, only one track needed.

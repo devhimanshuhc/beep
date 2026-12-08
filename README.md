@@ -1,6 +1,7 @@
 # job-feed-starter (practice repo for a hiring task)
 
 A small Python job feed. `jobfeed/feed.py` cleans `data/jobs.json` (325 fictional posts) into a fresher-only feed.
+
 Live API: https://beep-ri0u.onrender.com/jobs?city=Pune&q=analyst (docs at `/docs`; free tier, first hit after idle is slow).
 
 Run locally:

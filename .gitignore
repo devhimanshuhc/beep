@@ -5,3 +5,4 @@ __pycache__/
 .entire/
 receipts/
 review-receipts/
+.venv/
