@@ -1,13 +1,16 @@
 """HTTP API for the job feed. Run: uvicorn jobfeed.api:app"""
-from pathlib import Path
-
 from fastapi import FastAPI
+from fastapi.responses import RedirectResponse
 
 from jobfeed.feed import load, search
 
-JOBS = load(Path(__file__).resolve().parent.parent / "data" / "jobs.json")
+JOBS = load()
 
 app = FastAPI(title="Job feed")
+
+@app.get("/", include_in_schema=False)
+def root():
+    return RedirectResponse("/docs")
 
 @app.get("/jobs")
 def jobs(city: str | None = None, q: str | None = None, fresher_only: bool = True):
