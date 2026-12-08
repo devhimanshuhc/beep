@@ -4,7 +4,7 @@
 - **Broke:** `dedupe` compared raw company/title/city, so "Data Analyst"/"pune" and "DATA ANALYST"/"Pune" both stayed.
 - **Changed:** fixed all three: `min()` of numbers; `dedupe` key lower + strip + `normalize_city`; `utm_*` stripped from urls.
 - **Changed:** `search()` + FastAPI `GET /jobs` (`city`, `q`, `fresher_only`) + tests; `pytest.ini`; `load()` from any cwd; `render.yaml`.
-- **Threw away:** url in the `dedupe` key; 44 groups had different base urls, so real dupes stopped merging. Url only gets `utm_*` cleaned.
+- **Threw away:** url in the `dedupe` key: 44 groups had different base urls, so dupes didn't merge. Url only gets `utm_*` cleaned.
 - **Limits:** Render free tier sleeps, so the first hit is slow; `dedupe` keeps the first-seen post, not the newest.
 - **Limits:** some "Senior" titles are tagged Fresher/Internship; left as is since `experience` is the source of truth.
 - **Not done:** frontend track.
